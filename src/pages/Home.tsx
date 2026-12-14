@@ -5,6 +5,7 @@ import About from '../components/sections/About';
 import Team from '../components/sections/Team';
 import Industries from '../components/sections/Industries';
 import Services from '../components/sections/Services';
+import FAQ from '../components/sections/FAQ';
 import Contact from '../components/sections/Contact';
 
 interface HomeProps {
@@ -21,6 +22,7 @@ export default function Home({ preloaderDone = false }: HomeProps) {
         <Team />
         <Industries />
         <Services />
+        <FAQ />
         <Contact />
       </main>
       <Footer />

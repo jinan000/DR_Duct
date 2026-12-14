@@ -2,7 +2,7 @@ import type { FormEvent } from 'react';
 import { useInView } from '../../hooks/useInView';
 import QuoteButton from '../ui/QuoteButton';
 import './Contact.css';
-import heroImg from '../../assets/images/hero-kitchen.png';
+import heroImg from '../../assets/images/hero-kitchen.webp';
 
 // Minimal Custom SVGs for Contact Details
 const PhoneIcon = () => (
@@ -57,7 +57,7 @@ export default function Contact() {
       {/* Cinematic Hero */}
       <div className="contact-hero" ref={heroRef}>
         <div className="contact-hero__bg">
-          <img src={heroImg} alt="Commercial Kitchen Extraction" className="contact-hero__img" />
+          <img src={heroImg} alt="Commercial kitchen extraction canopy and ventilation system" className="contact-hero__img" width={1024} height={1024} loading="lazy" decoding="async" />
           <div className="contact-hero__overlay"></div>
         </div>
         
@@ -66,10 +66,10 @@ export default function Contact() {
             <span className="contact-eyebrow-line"></span>
             CONTACT US
           </div>
-          <h1 className={`contact-heading anim-reveal-up delay-100 ${heroInView ? 'is-visible' : ''}`}>
+          <h2 className={`contact-heading anim-reveal-up delay-100 ${heroInView ? 'is-visible' : ''}`}>
             <span>WE'RE HERE</span>
             <span>TO <span className="contact-heading-highlight">HELP.</span></span>
-          </h1>
+          </h2>
           <p className={`contact-subtitle anim-reveal-up delay-200 ${heroInView ? 'is-visible' : ''}`}>
             Need professional kitchen extract and duct cleaning?<br/>
             Speak with the Dr. Duct team about your requirements.

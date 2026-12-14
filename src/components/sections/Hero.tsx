@@ -15,7 +15,7 @@ import { useGyroParallax } from '../../hooks/useGyroParallax';
 import './Hero.css';
 
 // ── Asset import ──
-import hoodImage from '../../assets/images/1parallax.png';
+import hoodImage from '../../assets/images/1parallax.webp';
 import parallax2 from '../../assets/images/2parallax.png';
 import parallax3 from '../../assets/images/3parallax.png';
 
@@ -419,9 +419,13 @@ export default function Hero({ preloaderDone = false }: HeroProps) {
         <div ref={hoodRef} className="hero__hood">
           <img
             src={hoodImage}
-            alt="Dr. Duct UK extraction hood"
+            alt="DR. DUCT UK LTD commercial kitchen extraction hood and stainless steel ductwork"
             className="hero__hood-img"
+            width={1200}
+            height={800}
             loading="eager"
+            fetchPriority="high"
+            decoding="sync"
             draggable={false}
           />
         </div>

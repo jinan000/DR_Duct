@@ -43,7 +43,7 @@ const HeroContent = forwardRef<HTMLDivElement, HeroContentProps>(
           {/* Editorial headline stack */}
           <div className="hero__headline">
             <h1 className="sr-only">
-              DR. DUCT UK LTD — More Than Cleaning
+              DR. DUCT UK LTD — Kitchen Extraction &amp; Commercial Duct Cleaning Specialists UK
             </h1>
             <div className="hero__headline-line hero__headline-safer" aria-hidden="true">
               MORE THAN

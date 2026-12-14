@@ -7,11 +7,11 @@ import CountUp from '../ui/CountUp';
 import TextType from '../ui/TextType';
 import './Industries.css';
 
-import heroImg from '../../assets/images/industry_hero.png';
-import restaurantImg from '../../assets/images/industry_restaurant.png';
-import hotelImg from '../../assets/images/industry_hotel.png';
-import healthcareImg from '../../assets/images/industry_healthcare.png';
-import manufacturingImg from '../../assets/images/industry_manufacturing.png';
+import heroImg from '../../assets/images/industry_hero.webp';
+import restaurantImg from '../../assets/images/industry_restaurant.webp';
+import hotelImg from '../../assets/images/industry_hotel.webp';
+import healthcareImg from '../../assets/images/industry_healthcare.webp';
+import manufacturingImg from '../../assets/images/industry_manufacturing.webp';
 
 // Inline minimal SVGs
 const ChefIcon = () => (
@@ -117,7 +117,7 @@ export default function Industries() {
       {/* ── HERO ── */}
       <div className="industries-hero">
         <div className={`industries-hero__bg ${heroLoaded ? 'is-loaded' : ''}`}>
-          <img src={heroImg} alt="Large scale industrial ventilation" loading="eager" />
+          <img src={heroImg} alt="Commercial kitchen and industrial ventilation ductwork system" width={1024} height={1024} loading="lazy" decoding="async" />
           <div className="industries-hero__overlay" />
         </div>
         
@@ -125,11 +125,11 @@ export default function Industries() {
           <span className="industries-hero__eyebrow label anim-fade-in-up">
             — INDUSTRIES WE SERVE —
           </span>
-          <h1 className="industries-hero__title heading-hero anim-fade-in-up delay-200">
+          <h2 className="industries-hero__title heading-hero anim-fade-in-up delay-200">
             <span>TAILORED CLEANING</span>
             <span>FOR EVERY</span>
             <span className="text-lime">INDUSTRY.</span>
-          </h1>
+          </h2>
           <p className="industries-hero__desc text-body anim-fade-in-up delay-400">
             Specialist extract and duct cleaning solutions designed around the demands of your environment.
           </p>
@@ -201,7 +201,7 @@ export default function Industries() {
             return (
               <ScrollStackItem key={industry.id} itemClassName={`industry-card ${isReverse ? 'industry-card--reverse' : ''} ${indInViews[index] ? 'is-visible' : ''}`}>
                 <div className="industry-card__image-wrap">
-                  <img src={industry.img} alt={`${industry.title.replace('\n', ' ')} environment`} loading="lazy" />
+                  <img src={industry.img} alt={`${industry.title.replace('\n', ' ')} kitchen extraction and duct cleaning`} width={1024} height={1024} loading="lazy" decoding="async" />
                   <div className="industry-card__image-overlay" />
                 </div>
                 <div ref={indRefs[index]} className="industry-card__content">

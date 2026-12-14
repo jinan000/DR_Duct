@@ -2,8 +2,8 @@ import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useInView } from '../../hooks/useInView';
-import heroImg from '../../assets/images/about-extraction-cinematic.png';
-import parallaxBg from '../../assets/images/parallax2fordiffereentiating.png';
+import heroImg from '../../assets/images/about-extraction-cinematic.webp';
+import parallaxBg from '../../assets/images/parallax2fordiffereentiating.webp';
 import BorderGlow from '../ui/BorderGlow';
 import './About.css';
 
@@ -136,7 +136,7 @@ export default function About() {
             </h2>
             
             <p className={`about__desc reveal-up delay-200 ${contentView.isInView ? 'in-view' : ''}`}>
-              <strong>Dr. Duct UK Ltd is a trusted provider of professional kitchen extract and duct cleaning services.</strong> We help commercial kitchens operate safely, stay compliant, and perform at their best.
+              <strong>Dr. Duct UK Ltd is a trusted provider of professional kitchen extract and commercial duct cleaning services across the UK.</strong> From Bedford and London to nationwide hospitality and industrial sites, we help commercial kitchens reduce fire risk, meet TR19 Grease standards, and maintain clean ventilation hygiene.
             </p>
           </div>
 
@@ -145,9 +145,12 @@ export default function About() {
             <div className="about__visual-wrapper">
               <img 
                 src={heroImg} 
-                alt="Professional kitchen extraction canopy and stainless steel ductwork" 
+                alt="Commercial kitchen extraction canopy degreasing and stainless steel ductwork cleaning" 
                 className="about__visual-img" 
+                width={1024}
+                height={1024}
                 loading="lazy"
+                decoding="async"
               />
               <div className="about__visual-gradient" aria-hidden="true" />
               

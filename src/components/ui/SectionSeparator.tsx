@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import transitionImg from '../../assets/images/parallax2fordiffereentiating.png';
+import transitionImg from '../../assets/images/parallax2fordiffereentiating.webp';
 import './SectionSeparator.css';
 
 gsap.registerPlugin(ScrollTrigger);
